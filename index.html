@@ -991,8 +991,8 @@
   </div>
   <div class="nav-controls">
     <div class="mode-switch">
-      <button class="mode-btn" id="nav-briefing" onclick="switchMainSection('briefing')">📚 船員宣導資料區</button>
-      <button class="mode-btn active" id="nav-quiz" onclick="switchMainSection('quiz')">🚢 船舶探索與測驗區</button>
+      <button class="mode-btn active" id="nav-briefing" onclick="switchMainSection('briefing')">📚 船員宣導資料區</button>
+      <button class="mode-btn" id="nav-quiz" onclick="switchMainSection('quiz')">🚢 船舶探索與測驗區</button>
     </div>
     <button class="btn-queue" id="btn-retry-queue" onclick="retryOfflineQueue()">🔄 補傳離線紀錄 (0)</button>
     <div class="progress-pill">
@@ -1014,7 +1014,7 @@
   </div>
 
   <!-- ==================== AREA 1: CREW AWARENESS & BRIEFING MATERIALS ==================== -->
-  <section class="briefing-section" id="section-briefing">
+  <section class="briefing-section active" id="section-briefing">
     <div class="briefing-grid">
       <!-- Left Card: TDP-FM12-1 Disaster Statistics -->
       <div class="b-card">
@@ -1062,7 +1062,7 @@
   </section>
 
   <!-- ==================== AREA 2: INTERACTIVE VESSEL MAP & QUIZ ZONE ==================== -->
-  <section class="quiz-section active" id="section-quiz">
+  <section class="quiz-section" id="section-quiz">
     <div class="workspace">
       <!-- Left Column -->
       <div class="left-col">
@@ -1299,7 +1299,7 @@
 const GAS_URL = "https://script.google.com/macros/s/AKfycbwy-X4fbEZdwa7dT5tPlckbk8lEl2ri5bX3wluuEZyW5FWRD_MtpifJ1zIjF9hvAxlu/exec";
 
 let lang = 'zh'; // 'zh', 'en', or 'id'
-let currentSection = 'quiz';
+let currentSection = 'briefing';
 let currentZone = 0;
 let activeTab = 'quiz';
 let selectedBodyPart = 'all';
